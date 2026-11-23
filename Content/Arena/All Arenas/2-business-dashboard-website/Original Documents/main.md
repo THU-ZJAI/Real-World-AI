@@ -97,7 +97,7 @@
 <p>Kimi-K3.1-Pro(by 月之暗面) Hugging Face：https://huggingface.co/moonshotai/Kimi-K3.1-Pro</p>
 <p>版本状态</p>
 <p>首发日期：2025-11-07</p>
-<p>最近更新：2026-11-20</p>
+<p>最近更新：2026-11-23</p>
 </td>
 </tr>
 </tbody>
