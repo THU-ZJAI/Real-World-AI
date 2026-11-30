@@ -97,7 +97,7 @@
 <p>DeepSeek-V4.1-Flash(by 深度求索) Hugging Face：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017</p>
 <p>版本状态</p>
 <p>首发日期：2026-01-07</p>
-<p>最近更新：2026-11-23</p>
+<p>最近更新：2026-11-30</p>
 </td>
 </tr>
 </tbody>

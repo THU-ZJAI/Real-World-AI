@@ -94,7 +94,7 @@
 <p>Claude Opus 5.5(by Anthropic)：https://www.anthropic.com/claude-opus-5-5</p>
 <p>版本状态</p>
 <p>首发日期：2025-11-07</p>
-<p>最近更新：2026-11-23</p>
+<p>最近更新：2026-11-30</p>
 </td>
 </tr>
 </tbody>
