@@ -11,7 +11,7 @@
   {
     "arena_no": "2",
     "champion": "云端版：Lovable + Kimi K3.1 Pro + Claude Code",
-    "challenger": "云端版：Lovable + GLM 5.4/Qwen4 Max/Hy4/MiniMax M3.1 Flash/DeepSeek V4.1 Flash 1017/LongCat 2.5/Kimi K2.7 Code+ Claude Code",
+    "challenger": "云端版：Lovable + GLM 5.4/Qwen4 Max/MiniMax M4/Hy4/DeepSeek V4.1 Flash 1017/LongCat 2.5/Kimi K2.7 Code+ Claude Code",
     "video_url_zh": "https://www.bilibili.com/video/BV1qxwXzAEME",
     "video_url_global": "https://www.bilibili.com/video/BV1qxwXzAEME",
     "video_cover_image_url": null,
@@ -20,7 +20,7 @@
   {
     "arena_no": "3",
     "champion": "私部署版：LangChain + GLM 5.3 + Pydantic + unstructured + Faiss",
-    "challenger": "私部署版：PI Agent+ Qwen4 Max/Hy4/Kimi K3.1 Pro/MiniMax M3.1 Flash/DeepSeek V4.1 Flash 1017/LongCat 2.5 + Docling OCR/Unlimited-OCR + YAML Workflow + Skills",
+    "challenger": "私部署版：PI Agent+ Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/DeepSeek V4.1 Flash 1017/LongCat 2.5 + Docling OCR/Unlimited-OCR + YAML Workflow + Skills",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -38,7 +38,7 @@
   {
     "arena_no": "5",
     "champion": "私部署版：BISHENG + GLM 5.3",
-    "challenger": "私部署版：BISHENG + Qwen4 Max/Hy4/Kimi K3.1 Pro/MiniMax M3.1 Flash/DeepSeek V4.1 Flash 1017/LongCat 2.5/Step 5 Preview/Ling 3.1 flash/Spark X2.6/ERNIE 5.5 Flash Preview",
+    "challenger": "私部署版：BISHENG + Qwen4 Max/MiniMax M4/Step 5/Hy4/Kimi K3.1 Pro/DeepSeek V4.1 Flash 1017/LongCat 2.5/Ling 3.1 flash/Spark X2.6/ERNIE 5.5 Flash Preview",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -92,7 +92,7 @@
   {
     "arena_no": "11",
     "champion": "私部署版：Coze + GLM 5.3",
-    "challenger": "私部署版：Coze +  Qwen4 Max/Hy4/Kimi K3.1 Pro/MiniMax M3.1 Flash/DeepSeek V4.1 Flash 1017/LongCat 2.5/Kimi K2.7 Code",
+    "challenger": "私部署版：Coze +  Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/DeepSeek V4.1 Flash 1017/LongCat 2.5/Kimi K2.7 Code",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -101,7 +101,7 @@
   {
     "arena_no": "12",
     "champion": "私部署版：LangChain + DeepSeek V4.1 Flash",
-    "challenger": "私部署版：LangChain + GLM 5.4/Qwen4 Max/Hy4/Kimi K3.1 Pro/MiniMax M3.1 Flash/LongCat 2.5  + Pydantic + unstructured + Faiss",
+    "challenger": "私部署版：LangChain + GLM 5.4/Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/LongCat 2.5  + Pydantic + unstructured + Faiss",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -110,7 +110,7 @@
   {
     "arena_no": "13",
     "champion": "私部署版：LangChain + GLM 5.3",
-    "challenger": "私部署版：LangChain + Qwen4 Max/Hy4/Kimi K3.1 Pro/MiniMax M3.1 Flash/DeepSeek V4.1 Flash 1017/LongCat 2.5  + Pydantic + unstructured + Faiss",
+    "challenger": "私部署版：LangChain + Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/DeepSeek V4.1 Flash 1017/LongCat 2.5  + Pydantic + unstructured + Faiss",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,

@@ -91,7 +91,7 @@
 <p>Gemini 4 Carbon(by Google) 官网：https://deepmind.google/models/model-cards/gemini-4-carbon</p>
 <p>版本状态</p>
 <p>首发日期：2025-11-27</p>
-<p>最近更新：2026-11-30</p>
+<p>最近更新：2026-12-07</p>
 </td>
 </tr>
 </tbody>
