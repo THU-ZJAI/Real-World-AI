@@ -2,7 +2,7 @@
   {
     "arena_no": "1",
     "champion": "私部署版：Claude Code + DeepSeek V4 Pro + StepSearch",
-    "challenger": "私部署版：DeepSeek Harness + DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/Hy4/Kimi K3.1 Pro/MiMo V2.6 Pro+ Metaso",
+    "challenger": "私部署版：DeepSeek Harness + Kimi K3.2 Flash/DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/Hy4/Kimi K3.1 Pro/MiMo V2.6 Pro+ Metaso",
     "video_url_zh": "https://www.bilibili.com/video/BV1FxFYzyEk8",
     "video_url_global": "https://www.bilibili.com/video/BV1FxFYzyEk8",
     "video_cover_image_url": null,
@@ -11,7 +11,7 @@
   {
     "arena_no": "2",
     "champion": "云端版：Lovable + Kimi K3.1 Pro + Claude Code",
-    "challenger": "云端版：Lovable + DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/MiniMax M4/Hy4/LongCat 2.6 Flash Preview/Kimi K3 + Claude Code",
+    "challenger": "云端版：Lovable + Kimi K3.2 Flash/Hy4.1 Flash/DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/MiniMax M4/Hy4/LongCat 2.6 Flash Preview + Claude Code",
     "video_url_zh": "https://www.bilibili.com/video/BV1qxwXzAEME",
     "video_url_global": "https://www.bilibili.com/video/BV1qxwXzAEME",
     "video_cover_image_url": null,
@@ -20,7 +20,7 @@
   {
     "arena_no": "3",
     "champion": "私部署版：LangChain + GLM 5.3 + Pydantic + unstructured + Faiss",
-    "challenger": "私部署版：PI Agent+ DeepSeek V4.1 Flash 1214/Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/LongCat 2.6 Flash Preview + Docling OCR/Unlimited-OCR + YAML Workflow + Skills",
+    "challenger": "私部署版：PI Agent+ Hy4.1 Flash/DeepSeek V4.1 Flash 1214/Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/LongCat 2.6 Flash Preview + Docling OCR/Unlimited-OCR + YAML Workflow + Skills",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -29,7 +29,7 @@
   {
     "arena_no": "4",
     "champion": "私部署版：Claude Code + Claude Opus 5.5 + FFmpeg + FunASR + PaddleSpeech",
-    "challenger": "私部署版：Hermes Agent + DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/Hy4/Kimi K3.1 Pro/MiMo V2.6 Pro/LongCat 2.6 Flash Preview + FFmpeg + Hy-ASR-3.0-preview/MOSS-Audio/FireRedASR/Qwen3-ASR/GLM-ASR/MiMo-V2.5-ASR/Confucius4-R2T2/Ming-3.0-ASR-Tiny + MOSS-TTS/VoxCPM/Qwen3-TTS/Fun-CosyVoice 3.0/GLM-TTS/Step-Audio-TTS/Confucius4-TTS/IndexTTS-2.5/Dots-TTS/FireRedTTS3/Ming-3.0-TTS",
+    "challenger": "私部署版：Hermes Agent + Hy4.1 Flash/DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/Hy4/Kimi K3.1 Pro/MiMo V2.6 Pro/LongCat 2.6 Flash Preview + FFmpeg + Hy-ASR-3.0-preview/MOSS-Audio/FireRedASR/Qwen3-ASR/GLM-ASR/MiMo-V2.5-ASR/Confucius4-R2T2/Ming-3.0-ASR-Tiny + MOSS-TTS/VoxCPM/Qwen3-TTS/Fun-CosyVoice 3.0/GLM-TTS/Step-Audio-TTS/Confucius4-TTS/IndexTTS-2.5/Dots-TTS/FireRedTTS3/Ming-3.0-TTS",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -38,7 +38,7 @@
   {
     "arena_no": "5",
     "champion": "私部署版：BISHENG + GLM 5.3",
-    "challenger": "私部署版：BISHENG + DeepSeek V4.1 Flash 1214/Qwen4 Max/MiniMax M4/Step 5/Hy4/Kimi K3.1 Pro/LongCat 2.6 Flash Preview/Ling 3.1 flash/Spark X2.6/ERNIE 5.5 Flash Preview",
+    "challenger": "私部署版：BISHENG + DeepSeek V4.1 Flash 1214/Qwen4 Max/MiniMax M4/Step 5/Hy4/Kimi K3.1 Pro/LongCat 2.6 Flash Preview/Ling 3.3 Flash/Spark X2.6/ERNIE 5.5 Flash Preview",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -56,7 +56,7 @@
   {
     "arena_no": "7",
     "champion": "私部署版：Gemini CLI + Gemini 4 Carbon",
-    "challenger": "私部署版：Claude Code + DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/Hy4/Kimi K3.1 Pro/MiMo V2.6 Pro",
+    "challenger": "私部署版：Claude Code + Hy4.1 Flash/DeepSeek V4.1 Flash 1214/GLM 5.4/Qwen4 Max/Hy4/Kimi K3.1 Pro/MiMo V2.6 Pro",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
@@ -92,7 +92,7 @@
   {
     "arena_no": "11",
     "champion": "私部署版：Coze + GLM 5.3",
-    "challenger": "私部署版：Coze + DeepSeek V4.1 Flash 1214/Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/LongCat 2.6 Flash Preview/Kimi K2.7 Code",
+    "challenger": "私部署版：Coze + Kimi K3.2 Flash/DeepSeek V4.1 Flash 1214/Qwen4 Max/MiniMax M4/Hy4/Kimi K3.1 Pro/LongCat 2.6 Flash Preview/Kimi K2.7 Code",
     "video_url_zh": null,
     "video_url_global": null,
     "video_cover_image_url": null,
